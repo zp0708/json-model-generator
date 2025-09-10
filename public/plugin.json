@@ -1,0 +1,36 @@
+{
+  "name": "JSON Model Generator",
+  "pluginName": "json-model-generator",
+  "description": "Convert JSON data into model classes for multiple programming languages (Swift, Java, Objective-C)",
+  "author": "Based on JSONExport by Ahmed Ali",
+  "homepage": "https://github.com/Ahmed-Ali/JSONExport",
+  "version": "1.0.0",
+  "main": "index.html",
+  "preload": "preload/services.js",
+  "logo": "logo.png",
+  "development": {
+    "main": "http://localhost:5173"
+  },
+  "platform": ["win32", "darwin", "linux"],
+  "features": [
+    {
+      "code": "json-model-generator",
+      "explain": "JSON转模型类代码生成器 - 支持Swift(Codable/Class/Struct)、Java(Android)、Objective-C(iOS)等多种语言和框架",
+      "icon": "logo.png",
+      "cmds": [
+        "JSON转模型",
+        "json to model",
+        "json转换",
+        "json convert",
+        "代码生成器",
+        "model generator",
+        "Swift模型",
+        "Java模型",
+        "OC模型",
+        "json2model",
+        "模型生成",
+        "实体类生成"
+      ]
+    }
+  ]
+}
